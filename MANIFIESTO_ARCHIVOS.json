@@ -1,0 +1,537 @@
+[
+  {
+    "archivo": "Datos finales/catalogo_contaminantes.csv",
+    "bytes": 472,
+    "sha256": "9ff7f318303a3fbac14c1f8eac8f48a67ca776e55158b498e6ff10c829129e21"
+  },
+  {
+    "archivo": "Datos finales/estaciones_catalogo_unico_81_combinaciones.csv",
+    "bytes": 11829,
+    "sha256": "6a0850bee7d04ac9b83e5131a36caff0431152bd392bd4c03cdf5e633b679a4b"
+  },
+  {
+    "archivo": "Datos finales/mediciones_historicas_2019-04_2026-05.csv",
+    "bytes": 25567659,
+    "sha256": "91b776da4570d9f95100e4ca5b70e8077c93fcad1bf663e8c31fbc160fc1f8f9"
+  },
+  {
+    "archivo": "Datos finales/mediciones_recientes_2026-11-01_2026-11-04.csv",
+    "bytes": 52075,
+    "sha256": "85a9222c5e03be23c0aa874bf7dfa1db3fb7e331c1861e306be58a71caff2680"
+  },
+  {
+    "archivo": "Documentacion/LEEME.txt",
+    "bytes": 1678,
+    "sha256": "68f94b68de3ea0dea3f167190508234d88f586a50fa5f4e4659b26803f2d167b"
+  },
+  {
+    "archivo": "Documentacion/Registro de cambios.md",
+    "bytes": 5302,
+    "sha256": "ded8aefe97b6878edb7a392a220ea8dcfeca9700478008b548954f9010d3c4cb"
+  },
+  {
+    "archivo": "Documentacion/trazabilidad_fusion.json",
+    "bytes": 87111,
+    "sha256": "494616e8fd9892f18aa2f679fe3a588059fa4ae6fbecbf9126c556264a893374"
+  },
+  {
+    "archivo": "EMPIEZA AQUI.txt",
+    "bytes": 660,
+    "sha256": "11e3a198a3575e5b3c4bf640b50ad56b59fb9fb99b0bffdd8e19128d4ec2da5b"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/contaminants-estacions-mesura-qualitat-aire/ qualitat_aire_contaminants.csv",
+    "bytes": 472,
+    "sha256": "9ff7f318303a3fbac14c1f8eac8f48a67ca776e55158b498e6ff10c829129e21"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/contaminants-estacions-mesura-qualitat-aire/inventario.json",
+    "bytes": 1003,
+    "sha256": "6920766fe2e12b5062efd7b23781f4b56841bf5ac0f7546b4b4736f0f5d76bcf"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/contaminants-estacions-mesura-qualitat-aire/metadatos_originales.json",
+    "bytes": 7513,
+    "sha256": "3818d5fd75caa3db45a088c3c7b9b5091c64333cfc8ccb4352896ff2e9859279"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2019_04_Abril_qualitat_aire_BCN.csv",
+    "bytes": 242416,
+    "sha256": "e9dd470d9473edeeab5817f132681b1fcfd457babc368e96af9e3cc4aba7e5bc"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2019_05_Maig_qualitat_aire_BCN.csv",
+    "bytes": 234560,
+    "sha256": "ee47fdbf7970bae98c87b8b26af7975fa0509e75c3052e711b79433a96de938c"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2019_06_Juny_qualitat_aire_BCN.csv",
+    "bytes": 184980,
+    "sha256": "c47896a458f7d14e7c9931b65a0b4c69d7e4e28dbc9262e00034ede4f93ff872"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2019_07_Juliol_qualitat_aire_BCN.csv",
+    "bytes": 167767,
+    "sha256": "1aa12547d5a07a03096e4fddcd8c23c74ed0c0112cf0ec71065929786ce31be3"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2019_08_Agost_qualitat_aire_BCN.csv",
+    "bytes": 251633,
+    "sha256": "c8ddb98fb33af0c79654412cc99e3bbaab30381c00206ea4344f96802ac594c5"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2019_09_Setembre_qualitat_aire_BCN.csv",
+    "bytes": 236217,
+    "sha256": "b21a790f45205a0360e0109db4df333682c4a7dd8178f24f40f58a250402bf18"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2019_10_Octubre_qualitat_aire_BCN.csv",
+    "bytes": 254195,
+    "sha256": "0c2e451bb80915e60f724cb3068cbfd5af1fac7ee1102071fe2d312e3038d9e6"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2019_11_Novembre_qualitat_aire_BCN.csv",
+    "bytes": 253915,
+    "sha256": "a56477c065b299e8ae1025ec5526ae6d85f7bc6a5e8634602e18479bd67f5a4b"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2019_12_Desembre_qualitat_aire_BCN.csv",
+    "bytes": 267330,
+    "sha256": "ccf54951c13b88f3715aca262266c9082e2083f16bcc7f9eab797986316de38f"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_01_Gener_qualitat_aire_BCN.csv",
+    "bytes": 267472,
+    "sha256": "ac089abdf73b0a6b1a3b724b51a82712a53edf8801b80206be77ecf1ee711820"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_02_Febrer_qualitat_aire_BCN.csv",
+    "bytes": 274163,
+    "sha256": "ddf0ce7ce38803605335f7cd4531ee328d27046c0f89288cda79b649826fcf57"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_03_Marc_qualitat_aire_BCN.csv",
+    "bytes": 288433,
+    "sha256": "7d1c57f1d58de2ee3dab40a190b5127dcf021c7f8dff07c7d3b11a1e820ebe0f"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_04_Abril_qualitat_aire_BCN.csv",
+    "bytes": 285914,
+    "sha256": "03554a1fb1427737fa3059dfb83dd332dbd5836c74dc782c4ff430acd1987900"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_05_Maig_qualitat_aire_BCN.csv",
+    "bytes": 322735,
+    "sha256": "42b425d809eba0b0e1141444bae8172c17e0972f7322e22eef8379cb2444deba"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_06_Juny_qualitat_aire_BCN.csv",
+    "bytes": 313326,
+    "sha256": "683b76b3a8edb653a4ec0dbe1e0da8a981521660b9df59e0a5808822ab5afcd2"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_07_Juliol_qualitat_aire_BCN.csv",
+    "bytes": 325061,
+    "sha256": "d835603294dd0e312753413b14018edfa57fae9103018d528195025a8c71ef77"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_08_Agost_qualitat_aire_BCN.csv",
+    "bytes": 292551,
+    "sha256": "8690199983c18338df76939ebda8b36d66fdc01130c3176334e4ea45955db763"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_09_Setembre_qualitat_aire_BCN.csv",
+    "bytes": 314819,
+    "sha256": "3a5392124782b13f002e114e90838df52ede6cc3885bb54e373e5511f7c77ac4"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_10_Octubre_qualitat_aire_BCN.csv",
+    "bytes": 326386,
+    "sha256": "c2305996de0accbef694aa6b99869ca78669eb53bc37649f1e6ac3c892d5a919"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_11_Novembre_qualitat_aire_BCN.csv",
+    "bytes": 274944,
+    "sha256": "fb15e0b2cc1ab8561b1ba4bd3fc27a0026056c40b1f2a3f9e544345b190a2872"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2020_12_Desembre_qualitat_aire_BCN.csv",
+    "bytes": 326008,
+    "sha256": "7b7120e62135e8db79fc5b727bdd4d48bdbcb8e2ef5476b39befb8c2af6e4f98"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_01_Gener_qualitat_aire_BCN.csv",
+    "bytes": 323944,
+    "sha256": "567573dc7510464f1da4da41e370f50331da4101e92e6770b7293bb22c8fc38d"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_02_Febrer_qualitat_aire_BCN.csv",
+    "bytes": 294588,
+    "sha256": "78e8b794af073a069f40a32cd8d6301ed615bb8e89be679ea27a6d7bf4f13835"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_03_Marc_qualitat_aire_BCN.csv",
+    "bytes": 326327,
+    "sha256": "2169aafda7dd623c53a2ca475ff4c51697293020ab6192c2fe13ff48aed3c4cc"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_04_Abril_qualitat_aire_BCN.csv",
+    "bytes": 317656,
+    "sha256": "3e234db230f7efc380b1a254dd870f062bee2d886f5441027a6bd89f5d1cb89b"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_05_Maig_qualitat_aire_BCN.csv",
+    "bytes": 365240,
+    "sha256": "c46b596602559cbcf3874ae7f9885eb73a105a39cdb74154608af7b1fa101677"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_06_Juny_qualitat_aire_BCN.csv",
+    "bytes": 354803,
+    "sha256": "3be97d51b7c15a372fb98b490f7e3e7f460b61cdc35105e56ccbdff37ed939db"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_07_Juliol_qualitat_aire_BCN.csv",
+    "bytes": 365771,
+    "sha256": "c6edac319445d06df99db087de08a033c0666889e62e63724cc6382559c613e6"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_08_Agost_qualitat_aire_BCN.csv",
+    "bytes": 365212,
+    "sha256": "60c16291c247a37b86bbd09600f92ede3fe3c0c811217c66f8e14a40ea487ae9"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_09_Setembre_qualitat_aire_BCN.csv",
+    "bytes": 354217,
+    "sha256": "318b0793fba75ea1ac788c26119619c21f93b2b64e55dfa52ee904a21e4f1696"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_10_Octubre_qualitat_aire_BCN.csv",
+    "bytes": 368919,
+    "sha256": "0b3d4bf089c055029d905f21ef33751e23af433d67e6fba620b85406d1f3f683"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_11_Novembre_qualitat_aire_BCN.csv",
+    "bytes": 348303,
+    "sha256": "3d407b5fa6ffe0e4d012b4da2e82a645abf8ea0af6f77c90c5d361929eb8714f"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2021_12_Desembre_qualitat_aire_BCN.csv",
+    "bytes": 374591,
+    "sha256": "d0a152713c03de61b488f22bddcebee31923ec02cd11f987fae418b0ff4e80ae"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_01_Gener_qualitat_aire_BCN.csv",
+    "bytes": 374963,
+    "sha256": "e0597cc45df7835ff97dedcd9305ef05cdec7068e404cb90cca9b8080e6d826f"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_02_Febrer_qualitat_aire_BCN.csv",
+    "bytes": 341816,
+    "sha256": "02c4b64d906d1fcb3baffe0a6171fda30cd98513643d9630da4644d40ea0664d"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_03_Marc_qualitat_aire_BCN.csv",
+    "bytes": 446792,
+    "sha256": "8cfc1cf9c81709c940e9ab7bb83bfbb33493500135f86fbdd86969ff156ab0f5"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_04_Abril_qualitat_aire_BCN.csv",
+    "bytes": 433493,
+    "sha256": "c78b4092723ef35426ca2b7901e8c15844840c160c379f339c3c4ae4d5d6e397"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_05_Maig_qualitat_aire_BCN.csv",
+    "bytes": 450759,
+    "sha256": "3ab67d60414886c4ce426a97db5814ff4470ff7b4965b219fdef24cac949b0fa"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_06_Juny_qualitat_aire_BCN.csv",
+    "bytes": 432023,
+    "sha256": "240be1669dae2c2ca16143a8419ecf868864c37b6a827b3ea8ebc0671fe29fbc"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_07_Juliol_qualitat_aire_BCN.csv",
+    "bytes": 446876,
+    "sha256": "1351895e718036aebb29b04194858c33eae409e4618f45b274ab8d1484a8846c"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_08_Agost_qualitat_aire_BCN.csv",
+    "bytes": 444952,
+    "sha256": "9ae4dae9cb84128c6f1ef62f4c1de064e5ca8c27b8f9bdc6d478c05471ac1ebd"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_09_Setembre_qualitat_aire_BCN.csv",
+    "bytes": 429809,
+    "sha256": "421f27a707200eca777cc72f118fb5471efc4a7044f4ab6735f179265f57be94"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_10_Octubre_qualitat_aire_BCN.csv",
+    "bytes": 450614,
+    "sha256": "bcb7b03b4e7f66e53c0073227b93554ba968707795fa32d23c89df5622803a1a"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_11_Novembre_qualitat_aire_BCN.csv",
+    "bytes": 434000,
+    "sha256": "a5dad7a78780e8fcc421d50c0b18706d679c178dde9f86bc167a55b789a909a0"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2022_12_Desembre_qualitat_aire_BCN.csv",
+    "bytes": 449307,
+    "sha256": "cbb72cd2f064754c690afb06a12804167d3e2cdaac3b818ebb481240454761f3"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_01_Gener_qualitat_aire_BCN.csv",
+    "bytes": 446464,
+    "sha256": "52e0a0314cd14f95d7f115aac619340dcb7891b01ebd0019538b0acb41d0ffbb"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_02_Febrer_qualitat_aire_BCN.csv",
+    "bytes": 405747,
+    "sha256": "e9661ba9e1653cbfbf222170d75d2a6f672153972dc94adf20b2dd700d51f36c"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_03_Marc_qualitat_aire_BCN.csv",
+    "bytes": 449419,
+    "sha256": "95dc92f109e5c4a687d3213e4187d115d288aeb5b95f63e487e8cf62c54b8ac7"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_04_Abril_qualitat_aire_BCN.csv",
+    "bytes": 438947,
+    "sha256": "501b776ddf948bc6b467a528d56413c254eaa7750f77e6ceb7c13ef72570e7fa"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_05_Maig_qualitat_aire_BCN.csv",
+    "bytes": 453221,
+    "sha256": "f5c9516f2e590dfa2deaf18fb7059c5fe3480ac3aca056f756fe4873165a0445"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_06_Juny_qualitat_aire_BCN.csv",
+    "bytes": 438433,
+    "sha256": "33c0c7ac24ff122feb0c29578df0e314fb855b4ea2e9710734f1c8749ab45499"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_07_Juliol_qualitat_aire_BCN.csv",
+    "bytes": 450011,
+    "sha256": "f3063133ba854ad1bb7b819e7cd29c357aa7e7f962ef94c65c9ec5adfe76273c"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_08_Agost_qualitat_aire_BCN.csv",
+    "bytes": 444676,
+    "sha256": "2356efe310e411f7baf3b8705ceb4c373e86408577425af4b32d05d6a504f80b"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_09_Setembre_qualitat_aire_BCN.csv",
+    "bytes": 430317,
+    "sha256": "1f80c239bdec9145daec1f746e631c16eac608e81f250b0a4ffdd8754ed0cffc"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_10_Octubre_qualitat_aire_BCN.csv",
+    "bytes": 446600,
+    "sha256": "87191684e6448ee33189571c99c72bb52d36ee0fcd0ed04e2de90d84899e5d7f"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_11_Novembre_qualitat_aire_BCN.csv",
+    "bytes": 432552,
+    "sha256": "cd51c95a43eca942c69cc489797a2e5a134ff6418af7c169012fdaf3c920fe24"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2023_12_Desembre_qualitat_aire_BCN.csv",
+    "bytes": 446978,
+    "sha256": "6507dc7d3ace3305926bdb296bf281fee0a716b7e6f8cea88ca0e2255b020bb8"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_01_Gener_qualitat_aire_BCN.csv",
+    "bytes": 439715,
+    "sha256": "b2bcc9bf746e8bc254a105e0f4c3701bd10973101d156aa48fa625c8ccaef793"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_02_Febrer_qualitat_aire_BCN.csv",
+    "bytes": 411154,
+    "sha256": "6c75bea1fd39bfefb3de7723ee84488236b0e891b088c3024c927e6f4f14504e"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_03_Marc_qualitat_aire_BCN.csv",
+    "bytes": 436455,
+    "sha256": "20c8d9cef96e7b5f7d6df3ac8ffe6511d3705fae7b9080b61d3dbbcef91fafec"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_04_Abril_qualitat_aire_BCN.csv",
+    "bytes": 421900,
+    "sha256": "534d2a74e8e09fac29538757f102bd228efdccd9a3e9893b4a2c66424d5f26b2"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_05_Maig_qualitat_aire_BCN.csv",
+    "bytes": 435228,
+    "sha256": "11789895468b7049e0cb4c0d48de2f3186244efdfe21798f5447d37328714d2e"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_06_Juny_qualitat_aire_BCN.csv",
+    "bytes": 408448,
+    "sha256": "222e7a3e15d6410d4858d0fc348cbb3bce9b5fe811e1e0a07c0f94f025c69542"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_07_Juliol_qualitat_aire_BCN.csv",
+    "bytes": 460054,
+    "sha256": "1b4ffde10c9373f7e04dd23d8a3dd5d34de628ac467536d182a24352ac65715c"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_08_Agost_qualitat_aire_BCN.csv",
+    "bytes": 459861,
+    "sha256": "bc666c0ee0c691a0fce5cb0820eeeadabffcba78978bfb3f61ff31342447718b"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_09_Setembre_qualitat_aire_BCN.csv",
+    "bytes": 443710,
+    "sha256": "54d8b67c841867c7742396d393f84dcd197bc61bf549f995683c8e1f938ef9d3"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_10_Octubre_qualitat_aire_BCN.csv",
+    "bytes": 461317,
+    "sha256": "6bf1480196f7c860bdef81ff13c4db8b3e2440b9b84391fb794b013d89cdab8b"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_11_Novembre_qualitat_aire_BCN.csv",
+    "bytes": 458075,
+    "sha256": "6549a9f10b480a6497f8232830fa5ab2dc306c701bf35e223e4aa162407a18c3"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2024_12_Desembre_qualitat_aire_BCN.csv",
+    "bytes": 482470,
+    "sha256": "fcbf9c8596125a63b3a159e17f716d4cfd24acebd0c7b998615df38f25669dfe"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_01_Gener_qualitat_aire_BCN.csv",
+    "bytes": 479761,
+    "sha256": "4cc3b71087a7dbbb8d992e9da377aec45af3c79d198db64088fa5334fe586e6a"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_02_Febrer_qualitat_aire_BCN.csv",
+    "bytes": 436204,
+    "sha256": "0314f53bc266b7f47a605865f95b243be5a86c7ab3dfd4b1ca8bd7b7a4e55138"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_03_Marc_qualitat_aire_BCN.csv",
+    "bytes": 478026,
+    "sha256": "b270c3c6a3785455d5d3d8d66b05933c5880c879ab57a4bff4e67b46f4048ff9"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_04_Abril_qualitat_aire_BCN.csv",
+    "bytes": 446455,
+    "sha256": "dd87a6712d3f19b9a700a312b83014cba99ca12e4d5b941df4554f1352e705b6"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_06_Juny_qualitat_aire_BCN.csv",
+    "bytes": 388033,
+    "sha256": "75a671105e8fdaf3af492f6833274093a64f016926fbd87517aeeea8a5d964ad"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_07_Juliol_qualitat_aire_BCN.csv",
+    "bytes": 476837,
+    "sha256": "455ba51c4eadc55db14d433eee9f884e308ddec7bc439b4b8f60a469b92baaea"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_08_Agost_qualitat_aire_BCN.csv",
+    "bytes": 480099,
+    "sha256": "21b480b314c5ff07e70ef98e02b74c14cedfbecd583006bcd699bc3a7eb5fe46"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_09_Setembre_qualitat_aire_BCN.csv",
+    "bytes": 467445,
+    "sha256": "a7654de04a8ca988278cafc8e81a46aea3dbf0568bfe11f9adc90f967db52ecb"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_10_Octubre_qualitat_aire_BCN.csv",
+    "bytes": 479620,
+    "sha256": "bcd59e08bf4b87b63feb32c5d9a4cba3dd9a6c7118ac0d9e5f9542c5b92cb147"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_11_Novembre_qualitat_aire_BCN.csv",
+    "bytes": 462455,
+    "sha256": "d5803bfdd42db47687d3079e6e1a665b5bbedf19e7398da16faf409bd3804008"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2025_12_Desembre_qualitat_aire_BCN.csv",
+    "bytes": 482136,
+    "sha256": "c07beba1e864aa30018f076d109b3623067f2150658710463ee022814ccd867b"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2026_01_Gener_qualitat_aire_BCN.csv",
+    "bytes": 534609,
+    "sha256": "e4cfae6c47dd5d604cfacb5721c87b8f26de4128ede9cf5022e7abfdf211cc47"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2026_02_Febrer_qualitat_aire_BCN.csv",
+    "bytes": 483194,
+    "sha256": "40930f34b1388fbdc61a82285dd5a81ef31d8469bf8734220c3439d41ed88c86"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2026_03_Marc_qualitat_aire_BCN.csv",
+    "bytes": 546020,
+    "sha256": "b8f06f78201613a691f082c658c87ef51cfc198d8dc358f52f2326b9a0a73009"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2026_04_Abril_qualitat_aire_BCN.csv",
+    "bytes": 519153,
+    "sha256": "1068cf3e7834486efa9b1dbdb700ca92dae9919e8df970b82c0aa95d65ff9f12"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/2026_05_Maig_qualitat_aire_BCN.csv",
+    "bytes": 536045,
+    "sha256": "44c38027f0cc318090f36aae2d03e10baa3663f5a85f7196355a9f20ab1738f6"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/inventario.json",
+    "bytes": 32788,
+    "sha256": "4ad91a94f0c2c1a0077dc09d88182cbe23b1db1a8833d8b48b1b4ab61afe9cb0"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/metadatos_originales.json",
+    "bytes": 192458,
+    "sha256": "4bd0e2a8dae76c5d4a42bd8717ac10e60bc9360391bf56385473262366c1598b"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-detall-bcn/Qualitat_Aire_Detall.csv",
+    "bytes": 52075,
+    "sha256": "85a9222c5e03be23c0aa874bf7dfa1db3fb7e331c1861e306be58a71caff2680"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-estacions-bcn/2019_Qualitat_Aire_Estacions.csv",
+    "bytes": 6071,
+    "sha256": "bbe36e93ff251f73acca6bbc94cf9ebc61e929bdd4749bc3353c82b19322f0e5"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-estacions-bcn/2021_Qualitat_Aire_Estacions.csv",
+    "bytes": 8714,
+    "sha256": "84487667f5884e6d6fefa3517cbd580adc61317ad3187bf6e29c7fe55ef717d3"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-estacions-bcn/2022_Qualitat_Aire_Estacions.csv",
+    "bytes": 6914,
+    "sha256": "2b1f49b481b522f32615e564806af1a5e5f8422900141a05ba4cddea527bf99e"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-estacions-bcn/2023_qualitat_aire_estacions.csv",
+    "bytes": 8323,
+    "sha256": "e7affc5faa0f0d4599cad5c1d715b9854354c95bbb488b502f652ffa1421f3f8"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-estacions-bcn/2025_qualitat_aire_estacions.csv",
+    "bytes": 8494,
+    "sha256": "febcc9d9da53911a1204974fd93a798d6ef47dd6bfc9e201b68e86c50b1ca91a"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-estacions-bcn/2026_qualitat_aire_estacions.csv",
+    "bytes": 10244,
+    "sha256": "566ac92f79a0af2c0e30d0d6f61ab99c6e60a91a286f4ac098f6596a280a81fe"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-estacions-bcn/inventario.json",
+    "bytes": 2998,
+    "sha256": "bca0724022a98494fe419c1adba1824f37f3d645a6ce69d71b862b8ad7cfa2c2"
+  },
+  {
+    "archivo": "Originales desde abril de 2019/qualitat-aire-estacions-bcn/metadatos_originales.json",
+    "bytes": 19973,
+    "sha256": "02bfa412cba0f76bd11b85b24481fcfbc6715ee83aa7865ef9c530509bb822eb"
+  }
+]

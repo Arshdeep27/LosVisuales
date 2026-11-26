@@ -1,0 +1,13 @@
+VERSION FINAL - CALIDAD DEL AIRE DE BARCELONA
+
+Datos finales: cuatro CSV para trabajar.
+- Historico mensual fusionado: 152.553 filas, abril de 2019 a mayo de 2026.
+- Datos recientes separados: 316 filas, 1 a 4 de noviembre de 2026.
+- Catalogo unico de estaciones: 81 combinaciones.
+- Catalogo de contaminantes: 21 codigos.
+
+Originales desde abril de 2019: 93 CSV conservados, sus inventarios y metadatos.
+Documentacion: registro de cambios, explicacion de las fusiones y trazabilidad.
+MANIFIESTO_ARCHIVOS.json: inventario con SHA-256 de los archivos de esta entrega.
+
+No es una serie temporal completa. Consulta las limitaciones en Documentacion.
